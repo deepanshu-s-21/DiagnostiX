@@ -4,12 +4,12 @@ DiagnostiX is an AI-powered health prediction web application that analyzes user
 
 ## Features
 
-- Disease prediction based on user-selected symptoms
-- Machine learning powered diagnosis assistance
-- Interactive and user-friendly interface
-- Fast and accurate symptom analysis
-- REST API integration between frontend and backend
-- Responsive design for desktop and mobile devices
+- AI/ML-based disease prediction using user-selected symptoms.
+- Intelligent diagnosis assistance powered by machine learning algorithms.
+- Interactive and intuitive user interface for seamless navigation.
+- Efficient symptom analysis with fast prediction results.
+- Seamless frontend–backend communication through RESTful APIs.
+- Fully responsive design optimized for desktop and mobile devices.
 
 ## Tech Stack
 
